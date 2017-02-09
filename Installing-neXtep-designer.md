@@ -75,7 +75,7 @@ Go to the dedicated section for [[DB2 repository database configuration]] or ask
 As soon as a dedicated database has been created, you are able to work with neXtep Designer. Run the neXtep binary located in the previously extracted neXtep folder. A new wizard dialog will come up :
 
 [[File:Install-firstStart.png]]
-
+[[https://github.com/christophefondacci/nextep-web/blob/gh-pages/wiki/Install-firstStart.png|alt=Install first start]]
 
 Click ''Next'' to define your repository database connection settings. Enter all the settings to connect to the database you created in the former step. Note that you can check that your connection settings are valid thanks to the ''Test connection'' button :
 

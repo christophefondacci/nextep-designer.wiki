@@ -18,9 +18,6 @@ In this section you will find a quick overview of what is neXtep Designer and ho
 * [[NeXtep Designer Overview]] : a quick overview of the database development IDE and what it can do for developers
 ** [[NeXtep Designer features]] : a complete list of the IDE features
 * [[neXtep installer|NeXtep Installer overview]] : an overview of the database installer and what it can do for production teams 
- 
-
-* [[Statement of direction]] : discover all upcoming features
 
 # Installing neXtep Designer
 

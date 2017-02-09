@@ -74,17 +74,17 @@ Go to the dedicated section for [[DB2 repository database configuration]] or ask
 
 As soon as a dedicated database has been created, you are able to work with neXtep Designer. Run the neXtep binary located in the previously extracted neXtep folder. A new wizard dialog will come up :
 
-[[File:Install-firstStart.png]]
+
 [[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-firstStart.png|alt=Install first start]]
 
 Click ''Next'' to define your repository database connection settings. Enter all the settings to connect to the database you created in the former step. Note that you can check that your connection settings are valid thanks to the ''Test connection'' button :
 
-[[File:Install-repoConnection.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-repoConnection.png]]
 
 
 Click ''Finish''. If your connection settings are correct, a new wizard will inform you that '''No repository has been found'''. The installation of the repository database should start when you click ''Next'' (it will last for approximately 5 minutes depending on your database vendor) :
 
-[[File:Install-repoInstall.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-repoInstall.png]]
 
 
 Click ''Next'' after the end of the installation (when this button becomes enabled). It may take a little time since neXtep Designer will try to connect for the first time to the fresh repository and will check that everything is OK.
@@ -93,7 +93,7 @@ Click ''Next'' after the end of the installation (when this button becomes enabl
 
 Any user connecting to the neXtep repository needs to be identified. Since you have just installed a new repository, you need to define at least one neXtep user in this repository. Click ''Add'' on the next dialog which lists existing users to create a new user. The following dialog will come up :
 
-[[File:Install-userCreation.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-userCreation.png]]
 
 
 Fill-in the details and select the ''Admin'' right which will allow you to administrate neXtep users later on. Validate your new user : you will now be able to ''Finish'' the user creation dialog.
@@ -102,7 +102,7 @@ Fill-in the details and select the ''Admin'' right which will allow you to admin
 
 Now you will see what appears each time you start neXtep Designer : the login page. Enter your login and password you defined for your neXtep user and click ''Connect'' :
 
-[[File:Install-login.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-login.png]]
 
 
 The following dialog will ask you to choose a workspace. Let's continue with the next tutorial to proceed with workspace creation.
@@ -116,32 +116,32 @@ You can check out the [[NeXtep Designer update Demo]] to familiarize yourself wi
 
 For quick update on your first start, after logging in, select the only workspace on the list by double clicking it. When the workbench opens, go in the menu ''Software'' and click on ''Find software updates''. A dialog will come up with 2 options. Keep the default ''Find updates of the currently installed features'' :
 
-[[File:Install-findUpdates.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-findUpdates.png]]
 
 
 If no update is available, a message will be displayed and that would mean you are up to date. Otherwise, you will see a neXtep update to install. You need to select it and click ''Next'' :
 
-[[File:Install-featureSelection.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-featureSelection.png]]
 
 
 The next section let you review license information (GPL v3), you need to accept the terms if you want to proceed with the update and click ''Next'', as follows :
 
-[[File:Install-acceptLicense.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-acceptLicense.png]]
 
 
 Finally, the install wizard let you specify the location where updates are downloaded. Leave the default settings (which will place the update in your current installation) and click ''Finish'' :
 
-[[File:Install-location.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-location.png]]
 
 
 Now the updates will be fetched from our website, and afterwards a confirmation dialog will prompt you to validate the installation, click ''Install all'' as follows :
 
-[[File:Install-featureVerif.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-featureVerif.png]]
 
 
 Finally, you will be asked to restart neXtep Designer, click ''Yes'' :
 
-[[File:Install-restartPrompt.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Install-restartPrompt.png]]
 
 
 You now have your product up to date with all the latest bug fixes and features available.

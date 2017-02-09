@@ -36,7 +36,7 @@ As a result, developing database models with neXtep designer implies the followi
 
 If you want to work on an existing database application, you will first start neXtep designer by capturing an existing ''application database''. The capture will be done by neXtep on your behalf by fetching the database structure and initialize the corresponding version controlled entities in the ''neXtep repository database'', as follows : 
 
-[[File:UseCase-reverse.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/UseCase-reverse.png]]
 
 {| border="1" style="background-color:#eeeeee;" cellpadding="3"
 |
@@ -47,7 +47,7 @@ Check out the '''[[NeXtep Designer reverse engineering Demo]]''' for a guided to
 
 When you develop with neXtep Designer, you interact only with its ''repository database''. You never alter your development application database ''until you say so''. This is what we call ''offline development'' :
 
-[[File:UseCase-offlineDev.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/UseCase-offlineDev.png]]
 
 {| border="1" style="background-color:#eeeeee;" cellpadding="3"
 |
@@ -58,7 +58,7 @@ Check out the '''[[NeXtep Designer getting started with offline development Demo
 
 After you designed new features on your data model, you can [[Synchronize_your_workspace_with_an_existing_database|synchronize your changes]] back to your development ''application database'' so that ''applicative'' developers and/or testers can plug new features based on the new model updates. NeXtep provides a synchronization engine which can upgrade your existing database to make it in synch with your offline developments :
 
-[[File:UseCase-synchro.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/UseCase-synchro.png]]
 
 {| border="1" style="background-color:#eeeeee;" cellpadding="3"
 |
@@ -69,7 +69,7 @@ Check out the '''[[NeXtep Designer getting started with synchronization Demo]]''
 
 Once you have finished all your developments, you will probably need to deliver them to a QA team for deployment / testing. NeXtep can generate a [[Delivering_database_updates#Understanding_database_deliveries|database delivery]] from a delta between 2 versions of a same database module. The delivery is a set of SQL files with a XML delivery descriptor :
 
-[[File:UseCase-deliveryExport.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/UseCase-deliveryExport.png]]
 
 {| border="1" style="background-color:#eeeeee;" cellpadding="3"
 |
@@ -80,4 +80,4 @@ Check out the '''[[NeXtep Designer package and deliver Demo]]''' for a guided to
 
 When a neXtep delivery has been exported, you can send it to any distant server for deployment. Deploying a neXtep delivery can be done through the standalone ''neXtep installer'' on any remote server. The [[neXtep installer|neXtep installer]] is a lightweight Java program which can understand neXtep deliveries (by reading the included XML delivery descriptor), check requirements (for example that a previous release N is already properly installed before deploying N+1), deploy the SQL and check database structure before and after installation for validation.
 
-[[File:UseCase-deliveryInstall.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/UseCase-deliveryInstall.png]]

@@ -6,7 +6,7 @@ NeXtep can handle many different database applications which may or may not depe
 
 Start neXtep designer and log in. In the workspace selection dialog, click on the ''Create a new workspace'' button at the bottom right. A workspace creation dialog will come up. Fill-in the name field, select the database vendor you want to work (this tutorial is vendor-neutral) with and click ''Finish'' since the ''Empty workspace'' is the default creation method. 
 
-[[File:Diagram-newWorkspace.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-newWorkspace.png]]
 
 
 
@@ -26,13 +26,13 @@ Creating a database module is very simple, you got 2 options :
 * Click on the toolbar icon [[File:Diagram-newModuleIcon.png]]
 * Right click on the workspace node from the ''Version Navigator'' view and select ''Add'' > ''Module'', as follows :
 
-[[File:Diagram-newModuleMenu.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-newModuleMenu.png]]
 
 
 
 The new module creation wizard will come up. Fill-in the fields ''Name'' and ''Description'' as follows and click ''Finish''.
 
-[[File:Diagram-newModule.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-newModule.png]]
 
 == Creating the diagram ==
 
@@ -43,7 +43,7 @@ To create a new diagram in the module we previously created, right click the mod
 
 The palette might be reduced at the opening of the diagram editor, if so you can locate it at the very left of your editor and click on the arrow to expand it. Here is what the palette looks like :
 
-[[File:Diagram-palette.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-palette.png]]
 
 
 === Creating a new table ===
@@ -56,7 +56,7 @@ So let's start designing our database model. We will create a new table using th
 
 The table editor wizard dialog will come up to let you define your table properties. Define the table as shown in the following screenshot :
 
-[[File:Diagram-newTableWizard.png]] 
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-newTableWizard.png]] 
 
 
 Now we will define a primary key for this table :
@@ -68,13 +68,13 @@ Now we will define a primary key for this table :
 *** The columns list on the left shows you ''eligible'' columns : that is to say columns of the table which are not yet in the key
 *** The columns list on the right shows you ''key columns'' : the columns which are part of the key
 
-[[File:Diagram-newUniqueKeyWizard.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-newUniqueKeyWizard.png]]
 
 
 
 Click ''Finish'' on the unique key editor and then ''Finish'' on the table editor and you will see your new table on the diagram :
 
-[[File:Diagram-firstTable.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-firstTable.png]]
 
 
 
@@ -105,7 +105,7 @@ Now let's create another table that will be the ''child'', that is to say connec
 
 Let's define the child table by filling the fields as follows :
 
-[[File:Diagram-childTable.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-childTable.png]]
 
 
 You may have noticed a ''Foreign keys'' tab in the table editor : this is one way to create foreign keys (just as we did for the primary key). But to demonstrate the diagramming features we will not use it right now so simply click ''Finish'' to create the table. You should now have two tables in your diagram : the ''PARENT'' and the ''CHILD''.
@@ -126,7 +126,7 @@ Now to create the foreign key we need to :
 
 Immediately after clicking on the ''PARENT'' table you will see a foreign key creation wizard pre-filled with the tables you selected, as shown by the following screenshot :
 
-[[File:Diagram-foreignKeyWizard.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-foreignKeyWizard.png]]
 
 
 
@@ -135,18 +135,18 @@ As you can see in the columns table at the bottom of the wizard, we need to spec
 
 A confirmation dialog will come up to indicate that you are about to alter the definition of the ''CHILD'' table :
 
-[[File:Diagram-confirmColumnCreation.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-confirmColumnCreation.png]]
 
 
 Confirm the action and you will now see that we now have matched our columns with the remote primary key columns and that the ''Finish'' button becomes available :
 
-[[File:Diagram-matchingColumns.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-matchingColumns.png]]
 
 
 
 Click ''Finish'' to proceed with the foreign key creation. You will now see that the tables are now connected by a foreign key constraint on your diagram :
 
-[[File:Diagram-diagramWithFK.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Diagram-diagramWithFK.png]]
 
 
 

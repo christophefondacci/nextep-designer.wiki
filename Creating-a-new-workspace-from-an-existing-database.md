@@ -10,19 +10,19 @@ Check out the [[NeXtep Designer reverse engineering Demo]] for a guided tour thr
 
 After you have logged in, you can see a workspace selection dialog which should look like this :
 
-[[File:Reverse-workspaceSelection.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Reverse-workspaceSelection.png]]
 
 
 
 Click on the ''Create a new workspace'' at the bottom right and you will see the new workspace creation wizard come up. A workspace is a "container" for elements you need to work with: everything you do with neXtep designer will be done in the context of a given workspace. Let's create a new workspace from ''Import structure from an existing database (Reverse engineering)'' by filling in the wizard as follows :
 
-[[File:Reverse-newWorkspace.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Reverse-newWorkspace.png]]
 
 
 
 And click next to proceed with database connection definition. This creation mode indicates that you want to fetch a database structure from an existing database connection and create neXtep version controlled elements from this structure. We now need to indicate the source database connection to extract the structure from. Fill-in the details of one of your existing connection :
 
-[[File:Reverse-connectionDefinition.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Reverse-connectionDefinition.png]]
 
 
 
@@ -34,11 +34,11 @@ Then click ''Finish'' to start importing the database structure.
 
 The neXtep environment will start and elements will start to be imported in this workspace. Immediately after the workbench has opened, you should see the following progress dialog reporting the import status :
 
-[[File:Reverse-importRunning.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Reverse-importRunning.png]]
 
 Or you might be asked for the database password if you haven't specified to remember it. After the import process is complete, you can navigate in your captured database content from the ''Version Navigator'' view which contains the imported database structure :
 
-[[File:Reverse-afterImport.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Reverse-afterImport.png]]
 
 
 

@@ -5,16 +5,16 @@ This project aims at building a development platform that provides all tools whi
 To learn more about the problematic of delivering database updates, we invite you to read the [[Delivering database updates]] article which will present you our vision of best and worst practices.
 
 
-## NeXtep version control repository
+# NeXtep version control repository
 
 The version control repository is the place where every element managed by neXtep designer is stored. For those familiar with other version control implementations like SVN, this repository is the equivalent to a SVN repository. But while SVN (or CVS or GIT) is a file-based repository that perfectly fits application developments' needs, the neXtep repository is entity-based : it stores (and handles versions for) structured content like tables, indexes, views, synonyms, etc. instead of plain text files.
 
 
 We implemented this repository for the specific needs of database developments : while an application can be built and packaged from its ''only'' set of source files, a database development is packaged depending on the <u>''state'' that the database had before this development</u>. Since versioning the database structure can provide information regarding these ''states'', neXtep designer uses its version control repository to generate the SQL scripts which can upgrade a given database ''state'' (or version) into another.
 
-== NeXtep designer overview ==
+# NeXtep designer overview
 
-=== ''Offline'' development ===
+## ''Offline'' development
 
 NeXtep designer allows you to work on an ''offline'' repository where every database structural element (tables, views, triggers, constraints, indexes, stored procedures, synonyms, storage information, etc.) is version controlled. This way neXtep natively manages all the various ''states'' your database has during the whole life of your application.
 
@@ -32,7 +32,7 @@ We are talking about ''offline'' developments as you do not work directly on a d
 
 As a result, developing database models with neXtep designer implies the following use cases :
 
-==== Fetching a database structure from an existing database ====
+### Fetching a database structure from an existing database
 
 If you want to work on an existing database application, you will first start neXtep designer by capturing an existing ''application database''. The capture will be done by neXtep on your behalf by fetching the database structure and initialize the corresponding version controlled entities in the ''neXtep repository database'', as follows : 
 
@@ -43,7 +43,7 @@ If you want to work on an existing database application, you will first start ne
 Check out the '''[[NeXtep Designer reverse engineering Demo]]''' for a guided tour through the creation of a workspace from an existing database.
 |}
 
-==== Working ''offline'' with the neXtep repository ====
+### Working ''offline'' with the neXtep repository
 
 When you develop with neXtep Designer, you interact only with its ''repository database''. You never alter your development application database ''until you say so''. This is what we call ''offline development'' :
 
@@ -54,7 +54,7 @@ When you develop with neXtep Designer, you interact only with its ''repository d
 Check out the '''[[NeXtep Designer getting started with offline development Demo]]''' to familiarize yourself with ''offline development'' using the neXtep repository.
 |}
 
-==== Synchronizing developments back to a development database ====
+### Synchronizing developments back to a development database
 
 After you designed new features on your data model, you can [[Synchronize_your_workspace_with_an_existing_database|synchronize your changes]] back to your development ''application database'' so that ''applicative'' developers and/or testers can plug new features based on the new model updates. NeXtep provides a synchronization engine which can upgrade your existing database to make it in synch with your offline developments :
 
@@ -65,7 +65,7 @@ After you designed new features on your data model, you can [[Synchronize_your_w
 Check out the '''[[NeXtep Designer getting started with synchronization Demo]]''' to familiarize yourself with the synchronization of a workspace with a development database.
 |}
 
-==== Generating the deliveries ====
+### Generating the deliveries
 
 Once you have finished all your developments, you will probably need to deliver them to a QA team for deployment / testing. NeXtep can generate a [[Delivering_database_updates#Understanding_database_deliveries|database delivery]] from a delta between 2 versions of a same database module. The delivery is a set of SQL files with a XML delivery descriptor :
 
@@ -76,7 +76,7 @@ Once you have finished all your developments, you will probably need to deliver 
 Check out the '''[[NeXtep Designer package and deliver Demo]]''' for a guided tour through the generation of a database delivery from a neXtep workspace.
 |}
 
-==== Installing neXtep deliveries ====
+### Installing neXtep deliveries
 
 When a neXtep delivery has been exported, you can send it to any distant server for deployment. Deploying a neXtep delivery can be done through the standalone ''neXtep installer'' on any remote server. The [[neXtep installer|neXtep installer]] is a lightweight Java program which can understand neXtep deliveries (by reading the included XML delivery descriptor), check requirements (for example that a previous release N is already properly installed before deploying N+1), deploy the SQL and check database structure before and after installation for validation.
 

@@ -8,7 +8,7 @@ You can learn more on the database delivery problematic on the dedicated section
 
 Delivering your development to a target ''unknown'' environment consists in the following workflow :
 
-[[File:Installer-overview.png]]
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Installer-overview.png]]
 
 
 

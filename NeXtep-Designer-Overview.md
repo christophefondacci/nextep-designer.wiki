@@ -5,7 +5,7 @@ This project aims at building a development platform that provides all tools whi
 To learn more about the problematic of delivering database updates, we invite you to read the [[Delivering database updates]] article which will present you our vision of best and worst practices.
 
 
-== NeXtep version control repository ==
+## NeXtep version control repository
 
 The version control repository is the place where every element managed by neXtep designer is stored. For those familiar with other version control implementations like SVN, this repository is the equivalent to a SVN repository. But while SVN (or CVS or GIT) is a file-based repository that perfectly fits application developments' needs, the neXtep repository is entity-based : it stores (and handles versions for) structured content like tables, indexes, views, synonyms, etc. instead of plain text files.
 

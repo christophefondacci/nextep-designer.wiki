@@ -1,4 +1,4 @@
-'''Welcome to the neXtep Softwares Wiki'''
+Welcome to the neXtep Softwares Wiki!
 
 This wiki is meant to provide useful and up to date information on the neXtep Designer product. 
 
@@ -16,7 +16,7 @@ And because database developments deserve free and powerful tools.
 
 In this section you will find a quick overview of what is neXtep Designer and how it could help you with your database developments:
 * [[NeXtep Designer Overview]] : a quick overview of the database development IDE and what it can do for developers
-** [[NeXtep Designer features]] : a complete list of the IDE features
+    * [[NeXtep Designer features]] : a complete list of the IDE features
 * [[neXtep installer|NeXtep Installer overview]] : an overview of the database installer and what it can do for production teams 
 
 # Installing neXtep Designer
@@ -28,18 +28,13 @@ First of all, you may want to install neXtep Designer on your computer to experi
 # Getting started
 
 To get started with neXtep Designer we propose you a series of tutorials which demonstrates some of its features:
-{| border="0" style="background:transparent;"
-|-valign="top"
-|
-[[Image:Reverse-demoSnapshot.png|left|On-line flash demos|link=NeXtep Designer Demos]]
-||
+[[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Reverse-demoSnapshot.png]]
 
 
 * [[NeXtep Designer tutorials]]
 
 
 * [[NeXtep Designer Demos]] : See neXtep designer in action through our Flash demos focused on the IDE key concepts and installation
-|}
 
 # Technical documentation reference
 

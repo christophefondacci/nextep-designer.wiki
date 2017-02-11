@@ -28,6 +28,7 @@ First of all, you may want to install neXtep Designer on your computer to experi
 # Getting started
 
 To get started with neXtep Designer we propose you a series of tutorials which demonstrates some of its features:
+
 [[https://github.com/christophefondacci/nextep-website/raw/gh-pages/wiki/Reverse-demoSnapshot.png]]
 
 
